@@ -19,3 +19,4 @@ talion
 conf
 middleware
 int.yaml
+plugin.sig
